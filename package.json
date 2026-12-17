@@ -1,0 +1,32 @@
+{
+  "name": "zipcheck",
+  "version": "0.1.0",
+  "description": "Audit archive extraction code for zip-slip and unsafe-unpack shapes",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "zipcheck": "bin/zipcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "zip-slip",
+    "archive",
+    "path-traversal",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
